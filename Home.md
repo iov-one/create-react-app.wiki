@@ -11,12 +11,14 @@ $ git merge facebook/master && git push
 
 ### 2. Create a patched version
 
+Get the version numbers `x` and `y` [from the original release](https://github.com/facebook/create-react-app/releases). Then
+
 ```
-$ git checkout v3.0.1
-$ git checkout -b 3.0.1-patched
+$ git checkout v3.x.y
+$ git checkout -b 3.x.y-patched
 ```
 
-Show diffs we applied last time
+Show diffs we applied last time (replace `3.0.1` with the version that was used last time)
 
 ```
 $ git log --pretty=oneline v3.0.1...origin/3.0.1-patched
