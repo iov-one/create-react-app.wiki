@@ -19,7 +19,7 @@ $ git checkout -b 3.0.1-patched
 Show diffs we applied last time
 
 ```
-$ git log --pretty=oneline v3.0.1...3.0.1-patched
+$ git log --pretty=oneline v3.0.1...origin/3.0.1-patched
 740c45029d6b0547fb6f6221caa2760f07842cf6 (origin/3.0.1-patched, 3.0.1-patched) Change repository
 076160b1ccb4ce4374e9992566b4a9b8aaefd55b Rename package to @iov/browser-extension-react-scripts
 17f51d8885c06e5e27050540ff11ea50e3c61fb1 [3.0.1] Update chrome extension config to 3.0.1
