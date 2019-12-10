@@ -6,7 +6,7 @@
 $ git remote add facebook https://github.com/facebook/create-react-app.git
 $ git fetch --all
 $ git checkout master
-$ git merge facebook/master && git push
+$ git merge facebook/master && git push && git push --tags
 ```
 
 ### 2. Create a patched version
@@ -36,7 +36,7 @@ $ git cherry-pick 17f51d88 076160b1 740c4502
 and resolve merge conflicts. Add a commit bumping the version and
 
 ```
-$ git push && git push --tags
+$ git push
 ```
 
 ### 3. Publish to npm
