@@ -36,7 +36,7 @@ $ git cherry-pick 17f51d88 076160b1 740c4502
 and resolve merge conflicts. Add a commit bumping the version and
 
 ```
-$ git push
+$ git push && git push --tags
 ```
 
 ### 3. Publish to npm
